@@ -22,21 +22,21 @@ OS2Version: 2
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 0
 CreationTime: 1680230654
-ModificationTime: 1768203233
+ModificationTime: 1792772907
 PfmFamily: 81
 TTFWeight: 400
 TTFWidth: 5
 LineGap: 128
 VLineGap: 0
 Panose: 0 0 6 0 0 0 0 0 0 0
-OS2TypoAscent: 1152
+OS2TypoAscent: 1536
 OS2TypoAOffset: 0
-OS2TypoDescent: -384
+OS2TypoDescent: -640
 OS2TypoDOffset: 0
 OS2TypoLinegap: 128
-OS2WinAscent: 1152
+OS2WinAscent: 1536
 OS2WinAOffset: 0
-OS2WinDescent: 384
+OS2WinDescent: 640
 OS2WinDOffset: 0
 HheadAscent: 1152
 HheadAOffset: 0
@@ -64,7 +64,7 @@ Lookup: 4 0 0 "half" { "half subtable"  } ['half' ('dev2' <'dflt' 'SAN ' > 'DFLT
 Lookup: 4 0 0 "vatu" { "vatu subtable"  } ['vatu' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
 Lookup: 6 0 0 "rakar_full" { "rakar_full subtable"  } ['vatu' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
 Lookup: 1 0 0 "Single Substitution lookup 8" { "Single Substitution lookup 8 subtable"  } []
-Lookup: 6 0 0 "'pres' Pre Base Substitutions in Devanagari2 lookup 9" { "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 0"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 1"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 2"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 3"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 4"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 5"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 6"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 7"  } ['pres' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
+Lookup: 6 0 0 "'pres' Pre Base Substitutions in Devanagari2 lookup 9" { "pres_tri_contextual_0"  "pres_tri_contextual_1"  "pres_tri_contextual_2"  "pres_tri_contextual_3"  "pres_tri_contextual_4"  "pres_tri_contextual_5"  "pres_tri_contextual_6"  "pres_tri_contextual_7"  "pres_tri_contextual_8"  "pres_tri_contextual_9"  "pres_tri_contextual_10"  "pres_tri_contextual_11"  "pres_tri_contextual_12"  "pres_tri_contextual_13"  "pres_tri_contextual_14"  "pres_tri_contextual_15"  "pres_tri_contextual_16"  "pres_tri_contextual_17"  "pres_tri_contextual_18"  "pres_tri_contextual_19"  "pres_tri_contextual_20"  "pres_tri_contextual_21"  "pres_tri_contextual_22"  "pres_tri_contextual_23"  "pres_tri_contextual_24"  "pres_tri_contextual_25"  "pres_tri_contextual_26"  "pres_tri_contextual_27"  "pres_tri_contextual_28"  "pres_tri_contextual_29"  "pres_tri_contextual_30"  "pres_tri_contextual_31"  "pres_tri_contextual_32"  "pres_tri_contextual_33"  "pres_tri_contextual_34"  "pres_tri_contextual_35"  "pres_tri_contextual_36"  "pres_tri_contextual_37"  "pres_tri_contextual_38"  "pres_tri_contextual_39"  "pres_tri_contextual_40"  "pres_tri_contextual_41"  "pres_tri_contextual_42"  "pres_tri_contextual_43"  "pres_tri_contextual_44"  "pres_tri_contextual_45"  "pres_tri_contextual_46"  "pres_tri_contextual_47"  "pres_tri_contextual_48"  "pres_tri_contextual_49"  "pres_tri_contextual_50"  "pres_tri_contextual_51"  "pres_tri_contextual_52"  "pres_tri_contextual_53"  "pres_tri_contextual_54"  "pres_tri_contextual_55"  "pres_tri_contextual_56"  "pres_tri_contextual_57"  "pres_tri_contextual_58"  "pres_tri_contextual_59"  "pres_tri_contextual_60"  "pres_tri_contextual_61"  "pres_tri_contextual_62"  "pres_tri_contextual_63"  "pres_tri_contextual_64"  "pres_tri_contextual_65"  "pres_tri_contextual_66"  "pres_tri_contextual_67"  "pres_tri_contextual_68"  "pres_tri_contextual_69"  "pres_tri_contextual_70"  "pres_tri_contextual_71"  "pres_tri_contextual_72"  "pres_tri_contextual_73"  "pres_tri_contextual_74"  "pres_tri_contextual_75"  "pres_tri_contextual_76"  "pres_tri_contextual_77"  "pres_tri_contextual_78"  "pres_tri_contextual_79"  "pres_tri_contextual_80"  "pres_tri_contextual_81"  "pres_tri_contextual_82"  "pres_tri_contextual_83"  "pres_tri_contextual_84"  "pres_tri_contextual_85"  "pres_tri_contextual_86"  "pres_tri_contextual_87"  "pres_tri_contextual_88"  "pres_tri_contextual_89"  "pres_tri_contextual_90"  "pres_tri_contextual_91"  "pres_tri_contextual_92"  "pres_tri_contextual_93"  "pres_tri_contextual_94"  "pres_tri_contextual_95"  "pres_tri_contextual_96"  "pres_tri_contextual_97"  "pres_tri_contextual_98"  "pres_tri_contextual_99"  "pres_tri_contextual_100"  "pres_tri_contextual_101"  "pres_tri_contextual_102"  "pres_tri_contextual_103"  "pres_tri_contextual_104"  "pres_tri_contextual_105"  "pres_tri_contextual_106"  "pres_tri_contextual_107"  "pres_tri_contextual_108"  "pres_tri_contextual_109"  "pres_tri_contextual_110"  "pres_tri_contextual_111"  "pres_tri_contextual_112"  "pres_tri_contextual_113"  "pres_tri_contextual_114"  "pres_tri_contextual_115"  "pres_tri_contextual_116"  "pres_tri_contextual_117"  "pres_tri_contextual_118"  "pres_tri_contextual_119"  "pres_tri_contextual_120"  "pres_tri_contextual_121"  "pres_tri_contextual_122"  "pres_tri_contextual_123"  "pres_tri_contextual_124"  "pres_tri_contextual_125"  "pres_tri_contextual_126"  "pres_tri_contextual_127"  "pres_tri_contextual_128"  "pres_tri_contextual_129"  "pres_tri_contextual_130"  "pres_tri_contextual_131"  "pres_tri_contextual_132"  "pres_tri_contextual_133"  "pres_tri_contextual_134"  "pres_tri_contextual_135"  "pres_tri_contextual_136"  "pres_tri_contextual_137"  "pres_tri_contextual_138"  "pres_tri_contextual_139"  "pres_tri_contextual_140"  "pres_tri_contextual_141"  "pres_tri_contextual_142"  "pres_tri_contextual_143"  "pres_tri_contextual_144"  "pres_tri_contextual_145"  "pres_tri_contextual_146"  "pres_tri_contextual_147"  "pres_tri_contextual_148"  "pres_tri_contextual_149"  "pres_tri_contextual_150"  "pres_tri_contextual_151"  "pres_tri_contextual_152"  "pres_tri_contextual_153"  "pres_tri_contextual_154"  "pres_tri_contextual_155"  "pres_tri_contextual_156"  "pres_tri_contextual_157"  "pres_tri_contextual_158"  "pres_tri_contextual_159"  "pres_tri_contextual_160"  "pres_tri_contextual_161"  "pres_tri_contextual_162"  "pres_tri_contextual_163"  "pres_tri_contextual_164"  "pres_tri_contextual_165"  "pres_tri_contextual_166"  "pres_tri_contextual_167"  "pres_tri_contextual_168"  "pres_tri_contextual_169"  "pres_tri_contextual_170"  "pres_tri_contextual_171"  "pres_tri_contextual_172"  "pres_tri_contextual_173"  "pres_tri_contextual_174"  "pres_tri_contextual_175"  "pres_tri_contextual_176"  "pres_tri_contextual_177"  "pres_tri_contextual_178"  "pres_tri_contextual_179"  "pres_tri_contextual_180"  "pres_tri_contextual_181"  "pres_tri_contextual_182"  "pres_tri_contextual_183"  "pres_tri_contextual_184"  "pres_tri_contextual_185"  "pres_tri_contextual_186"  "pres_tri_contextual_187"  "pres_tri_contextual_188"  "pres_tri_contextual_189"  "pres_tri_contextual_190"  "pres_tri_contextual_191"  "pres_tri_contextual_192"  "pres_tri_contextual_193"  "pres_tri_contextual_194"  "pres_tri_contextual_195"  "pres_tri_contextual_196"  "pres_tri_contextual_197"  "pres_tri_contextual_198"  "pres_tri_contextual_199"  "pres_cluster_contextual_0"  "pres_cluster_contextual_1"  "pres_cluster_contextual_2"  "pres_cluster_contextual_3"  "pres_cluster_contextual_4"  "pres_cluster_contextual_5"  "pres_cluster_contextual_6"  "pres_cluster_contextual_7"  "pres_cluster_contextual_8"  "pres_cluster_contextual_9"  "pres_cluster_contextual_10"  "pres_cluster_contextual_11"  "pres_cluster_contextual_12"  "pres_cluster_contextual_13"  "pres_cluster_contextual_14"  "pres_cluster_contextual_15"  "pres_cluster_contextual_16"  "pres_cluster_contextual_17"  "pres_cluster_contextual_18"  "pres_cluster_contextual_19"  "pres_cluster_contextual_20"  "pres_cluster_contextual_21"  "pres_cluster_contextual_22"  "pres_cluster_contextual_23"  "pres_cluster_contextual_24"  "pres_cluster_contextual_25"  "pres_cluster_contextual_26"  "pres_cluster_contextual_27"  "pres_cluster_contextual_28"  "pres_cluster_contextual_29"  "pres_cluster_contextual_30"  "pres_cluster_contextual_31"  "pres_cluster_contextual_32"  "pres_cluster_contextual_33"  "pres_cluster_contextual_34"  "pres_cluster_contextual_35"  "pres_cluster_contextual_36"  "pres_cluster_contextual_37"  "pres_cluster_contextual_38"  "pres_cluster_contextual_39"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 7"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 6"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 5"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 4"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 3"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 2"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 1"  "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 0"  } ['pres' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
 Lookup: 1 0 0 "Single Substitution lookup 10" { "Single Substitution lookup 10 subtable"  } []
 Lookup: 1 0 0 "Single Substitution lookup 11" { "Single Substitution lookup 11 subtable"  } []
 Lookup: 1 0 0 "Single Substitution lookup 12" { "Single Substitution lookup 12 subtable"  } []
@@ -81,31 +81,66 @@ Lookup: 1 0 0 "Single Substitution lookup 22" { "Single Substitution lookup 22 s
 Lookup: 1 0 0 "CONTEXTUAL_matra_vocalic_liquid_to_reph" { "CONTEXTUAL_matra_vocalic_liquid_to_reph subtable"  } []
 Lookup: 6 0 0 "abvs_ra_matra_vocalic_liquids" { "abvs_ra_matra_vocalic_liquids subtable"  } ['abvs' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
 Lookup: 4 0 0 "blws" { "blws subtable"  } ['blws' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
-Lookup: 6 0 0 "'psts' Post Base Substitutions in Devanagari2 lookup 26" { "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 0"  "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 1"  "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 2"  } ['psts' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
+Lookup: 6 0 0 "'psts' Post Base Substitutions in Devanagari2 lookup 26" { "psts_rakar_contextual_five"  "psts_rakar_contextual_four"  "psts_rakar_contextual_three"  "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 0"  "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 1"  "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 2"  } ['psts' ('dev2' <'dflt' 'SAN ' > 'DFLT' <'dflt' > ) ]
 Lookup: 1 0 0 "Single Substitution lookup 27" { "Single Substitution lookup 27 subtable"  } []
 Lookup: 1 0 0 "Single Substitution lookup 28" { "Single Substitution lookup 28 subtable"  } []
 Lookup: 1 0 0 "Single Substitution lookup 29" { "Single Substitution lookup 29 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 30" { "Single Substitution lookup 30 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 31" { "Single Substitution lookup 31 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 32" { "Single Substitution lookup 32 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 33" { "Single Substitution lookup 33 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 34" { "Single Substitution lookup 34 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 35" { "Single Substitution lookup 35 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 36" { "Single Substitution lookup 36 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 37" { "Single Substitution lookup 37 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 38" { "Single Substitution lookup 38 subtable"  } []
+Lookup: 1 0 0 "Single Substitution lookup 39" { "Single Substitution lookup 39 subtable"  } []
 Lookup: 260 0 0 "'mark' Mark Positioning in Devanagari2 lookup 0" { "'mark' Mark Positioning in Devanagari2 lookup 0-1"  } ['mark' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'dev2' <'dflt' > 'deva' <'dflt' > 'latn' <'dflt' > ) ]
+Lookup: 262 0 0 "'mkmk' Mark to Mark in Devanagari2 lookup 1" { "'mkmk' Mark to Mark in Devanagari2 lookup 1-1"  } ['mkmk' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'dev2' <'dflt' > 'deva' <'dflt' > 'latn' <'dflt' > ) ]
 MarkAttachClasses: 1
 DEI: 91125
+ChainSub2: coverage "psts_rakar_contextual_five" 0 0 0 1
+ 1 2 0
+  Coverage: 6 long_i
+  BCoverage: 18 rakar rakar_double
+  BCoverage: 31 ka nga Pa ka_nukta Pa_nukta kwa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 29"
+EndFPST
+ChainSub2: coverage "psts_rakar_contextual_four" 0 0 0 1
+ 1 2 0
+  Coverage: 6 long_i
+  BCoverage: 18 rakar rakar_double
+  BCoverage: 20 Ta Da dhDha Da_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 28"
+EndFPST
+ChainSub2: coverage "psts_rakar_contextual_three" 0 0 0 1
+ 1 2 0
+  Coverage: 6 long_i
+  BCoverage: 18 rakar rakar_double
+  BCoverage: 53 Xa ta da dha ha La dhdha da_nukta La_nukta marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 27"
+EndFPST
 ChainSub2: coverage "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 2" 0 0 0 1
  1 1 0
   Coverage: 6 long_i
-  BCoverage: 9 ka nga Pa
+  BCoverage: 42 ka nga Pa ka_nukta Pa_nukta kwa marwari_da
  1
   SeqLookup: 0 "Single Substitution lookup 29"
 EndFPST
 ChainSub2: coverage "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 1" 0 0 0 1
  1 1 0
   Coverage: 6 long_i
-  BCoverage: 14 Ta da Da dhDha
+  BCoverage: 20 Ta Da dhDha Da_nukta
  1
   SeqLookup: 0 "Single Substitution lookup 28"
 EndFPST
 ChainSub2: coverage "'psts' Post Base Substitutions in Devanagari2 lookup 26 contextual 0" 0 0 0 1
  1 1 0
   Coverage: 6 long_i
-  BCoverage: 15 Xa ta dha ha La
+  BCoverage: 60 Xa ta da dha ha La dhdha da_nukta La_nukta da_bar la_variant
  1
   SeqLookup: 0 "Single Substitution lookup 27"
 EndFPST
@@ -145,6 +180,2126 @@ ChainSub2: glyph "CONTEXTUAL_ra_to_vocalic_liquid contextual 0" 0 0 0 1
  1
   SeqLookup: 0 "Single Substitution lookup 19"
 EndFPST
+ChainSub2: coverage "pres_tri_contextual_0" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 16"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_1" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_2" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_3" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_4" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_5" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_6" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_7" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_8" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_9" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_10" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_11" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_12" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_13" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_14" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_15" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_16" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_17" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_18" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_19" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_20" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_21" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_22" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_23" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_24" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_25" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_26" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_27" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_28" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_29" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_30" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_31" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_32" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_33" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_34" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_35" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_36" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_37" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_38" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_39" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 7 Ka_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_40" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_41" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_42" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_43" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_44" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_45" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_46" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_47" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_48" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_49" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_50" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_51" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_52" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_53" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_54" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_55" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_56" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_57" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_58" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_59" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_60" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_61" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_62" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_63" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_64" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_65" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_66" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_67" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_68" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_69" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_70" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_71" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_72" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_73" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_74" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_75" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_76" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_77" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_78" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_79" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 7 Ka_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_80" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_81" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_82" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_83" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_84" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_85" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_86" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_87" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_88" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_89" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_90" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_91" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_92" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_93" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_94" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_95" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_96" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_97" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_98" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_99" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_100" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_101" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_102" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_103" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_104" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_105" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_106" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_107" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_108" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_109" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_110" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_111" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_112" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_113" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_114" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_115" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_116" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_117" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_118" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_119" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 7 Ka_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_120" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_121" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_122" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_123" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_124" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_125" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_126" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_127" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_128" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_129" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_130" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_131" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_132" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_133" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_134" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_135" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_136" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_137" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_138" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_139" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_140" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_141" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_142" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_143" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_144" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_145" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_146" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_147" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_148" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_149" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_150" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_151" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_152" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_153" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_154" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_155" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_156" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_157" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_158" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_159" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 7 Ka_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_160" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_161" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_162" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_163" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_164" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_165" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_166" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_167" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_168" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_169" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_170" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_171" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_172" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_173" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_174" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_175" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_176" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_177" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_178" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_179" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_180" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_181" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_182" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_183" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_184" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_185" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_186" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_187" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_188" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_189" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_190" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_191" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_192" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_193" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 37"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_194" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 38"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_195" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_196" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_197" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_198" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_tri_contextual_199" 0 0 0 1
+ 1 0 3
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 7 Ka_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 39"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_0" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 13"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_1" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 14"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_2" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 15"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_3" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 16"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_4" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_5" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_6" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_7" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 33 na_half pa_half wa_half thra_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_8" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 14"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_9" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 15"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_10" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 16"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_11" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_12" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_13" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_14" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_15" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 91 ga_half tha_half Tha_half ba_half Ba_half ma_half ya_half Sa_half za_half Sra_half nna_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_16" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 15"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_17" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 16"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_18" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_19" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_20" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_21" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_22" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_23" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 107 Ga_half xa_half ja_half Ja_half nya_half Na_half Dha_half sa_half kza_half dhya_half hya_half ra_nukta_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_24" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 16"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_25" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_26" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_27" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_28" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_29" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_30" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_31" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 78 ka_half la_half Pa_half gnya_half hma_half ththa_half kwa_half La_half Xa_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_32" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 10 marwari_da
+ 1
+  SeqLookup: 0 "Single Substitution lookup 17"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_33" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 40 da ha nga Ta ra ra_nukta da_nukta da_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 30"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_34" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 75 ka ta Da dha na pa Pa wa thra dhdha kwa ka_nukta Da_nukta Pa_nukta na_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 31"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_35" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 73 ga tha Tha ba Ba ma ya Sa za Sra dhwa nna ga_nukta ya_nukta ga_bar ba_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 32"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_36" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 105 Ga xa Xa ja Ja nya Na Dha La sa la_variant kza dhya hya ya_slash ja_nukta_triple ja_nukta La_nukta ja_bar
+ 1
+  SeqLookup: 0 "Single Substitution lookup 33"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_37" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 17 la gnya hma ththa
+ 1
+  SeqLookup: 0 "Single Substitution lookup 34"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_38" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 11 Ka Ka_nukta
+ 1
+  SeqLookup: 0 "Single Substitution lookup 35"
+EndFPST
+ChainSub2: coverage "pres_cluster_contextual_39" 0 0 0 1
+ 1 0 2
+  Coverage: 7 short_i
+  FCoverage: 7 Ka_half
+  FCoverage: 5 dhDha
+ 1
+  SeqLookup: 0 "Single Substitution lookup 36"
+EndFPST
 ChainSub2: coverage "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 7" 0 0 0 1
  1 0 1
   Coverage: 7 short_i
@@ -169,7 +2324,7 @@ EndFPST
 ChainSub2: coverage "'pres' Pre Base Substitutions in Devanagari2 lookup 9 contextual 4" 0 0 0 1
  1 0 1
   Coverage: 7 short_i
-  FCoverage: 78 Ga xa Xa ja Ja nya Na Dha sa La kza dhya hya ya_slash La_nukta ja_nukta ja_bar
+  FCoverage: 89 Ga xa Xa ja Ja nya Na Dha sa La kza dhya hya ya_slash La_nukta ja_nukta ja_bar la_variant
  1
   SeqLookup: 0 "Single Substitution lookup 14"
 EndFPST
@@ -227,21 +2382,22 @@ ShortTable: maxp 16
   0
 EndShort
 LangName: 1033 "" "" "Regular" "DevanagariPixel" "" "" "" "" "" "Shankar Sivarajan"
-Encoding: Custom
+Encoding: UnicodeBmp
+Compacted: 1
 UnicodeInterp: none
 NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 0 52 18
+WinInfo: 0 77 26
 BeginPrivate: 0
 EndPrivate
 TeXData: 1 0 0 174080 87040 58026 0 1048576 58026 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
-AnchorClass2: "nukta" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "rakar" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "mark_down" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "mark_up" "'mark' Mark Positioning in Devanagari2 lookup 0-1"
-BeginChars: 190 191
+AnchorClass2: "nukta" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "rakar" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "mark_down" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "mark_up" "'mark' Mark Positioning in Devanagari2 lookup 0-1" "mark_reph" "'mkmk' Mark to Mark in Devanagari2 lookup 1-1"
+BeginChars: 65621 199
 
 StartChar: .notdef
-Encoding: 111 -1 0
+Encoding: 65536 -1 0
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -272,7 +2428,7 @@ EndSplineSet
 EndChar
 
 StartChar: space
-Encoding: 0 32 1
+Encoding: 32 32 1
 Width: 384
 GlyphClass: 1
 Flags: W
@@ -280,7 +2436,7 @@ LayerCount: 2
 EndChar
 
 StartChar: uni00A0
-Encoding: 1 160 2
+Encoding: 160 160 2
 Width: 384
 GlyphClass: 1
 Flags: W
@@ -288,11 +2444,12 @@ LayerCount: 2
 EndChar
 
 StartChar: candrabindu
-Encoding: 3 2305 3
+Encoding: 2305 2305 3
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -256 1024 mark 0
+AnchorPoint: "mark_reph" -256 1152 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -315,11 +2472,12 @@ EndSplineSet
 EndChar
 
 StartChar: anusvara
-Encoding: 4 2306 4
+Encoding: 2306 2306 4
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -128 1024 mark 0
+AnchorPoint: "mark_reph" -128 1152 mark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -334,7 +2492,7 @@ EndSplineSet
 EndChar
 
 StartChar: visarga
-Encoding: 5 2307 5
+Encoding: 2307 2307 5
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -355,10 +2513,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_a_short
-Encoding: 6 2308 6
+Encoding: 2308 2308 6
 Width: 896
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 640 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -433,10 +2592,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_a
-Encoding: 7 2309 7
+Encoding: 2309 2309 7
 Width: 896
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 640 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -492,10 +2652,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_aa
-Encoding: 8 2310 8
+Encoding: 2310 2310 8
 Width: 1152
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 896 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -556,10 +2717,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_i
-Encoding: 9 2311 9
+Encoding: 2311 2311 9
 Width: 640
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 256 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -607,10 +2769,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_ii
-Encoding: 10 2312 10
+Encoding: 2312 2312 10
 Width: 640
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 256 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -674,10 +2837,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_u
-Encoding: 11 2313 11
+Encoding: 2313 2313 11
 Width: 640
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 384 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -718,10 +2882,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_uu
-Encoding: 12 2314 12
+Encoding: 2314 2314 12
 Width: 1024
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 384 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -780,7 +2945,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_r
-Encoding: 13 2315 13
+Encoding: 2315 2315 13
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -849,7 +3014,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_l
-Encoding: 14 2316 14
+Encoding: 2316 2316 14
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -909,10 +3074,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_e_candra
-Encoding: 15 2317 15
+Encoding: 2317 2317 15
 Width: 768
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 512 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -973,10 +3139,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_e_short
-Encoding: 16 2318 16
+Encoding: 2318 2318 16
 Width: 768
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 512 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1044,10 +3211,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_e
-Encoding: 17 2319 17
+Encoding: 2319 2319 17
 Width: 768
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 512 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1093,10 +3261,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_ai
-Encoding: 18 2320 18
+Encoding: 2320 2320 18
 Width: 768
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 512 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1157,10 +3326,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_o_candra
-Encoding: 19 2321 19
+Encoding: 2321 2321 19
 Width: 1152
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 896 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1236,10 +3406,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_o_short
-Encoding: 20 2322 20
+Encoding: 2322 2322 20
 Width: 1152
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 896 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1321,10 +3492,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_o
-Encoding: 21 2323 21
+Encoding: 2323 2323 21
 Width: 1152
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 896 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1399,10 +3571,11 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_au
-Encoding: 22 2324 22
+Encoding: 2324 2324 22
 Width: 1152
 GlyphClass: 1
 Flags: W
+AnchorPoint: "mark_up" 896 1024 basechar 0
 LayerCount: 2
 Fore
 SplineSet
@@ -1489,7 +3662,7 @@ EndSplineSet
 EndChar
 
 StartChar: ka
-Encoding: 23 2325 23
+Encoding: 2325 2325 23
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -1546,7 +3719,7 @@ EndSplineSet
 EndChar
 
 StartChar: Ka
-Encoding: 24 2326 24
+Encoding: 2326 2326 24
 Width: 1152
 GlyphClass: 1
 Flags: W
@@ -1614,7 +3787,7 @@ EndSplineSet
 EndChar
 
 StartChar: ga
-Encoding: 25 2327 25
+Encoding: 2327 2327 25
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -1652,7 +3825,7 @@ EndSplineSet
 EndChar
 
 StartChar: Ga
-Encoding: 26 2328 26
+Encoding: 2328 2328 26
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -1707,7 +3880,7 @@ EndSplineSet
 EndChar
 
 StartChar: nga
-Encoding: 27 2329 27
+Encoding: 2329 2329 27
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -1761,7 +3934,7 @@ EndSplineSet
 EndChar
 
 StartChar: xa
-Encoding: 28 2330 28
+Encoding: 2330 2330 28
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -1796,7 +3969,7 @@ EndSplineSet
 EndChar
 
 StartChar: Xa
-Encoding: 29 2331 29
+Encoding: 2331 2331 29
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -1867,7 +4040,7 @@ EndSplineSet
 EndChar
 
 StartChar: ja
-Encoding: 30 2332 30
+Encoding: 2332 2332 30
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -1910,7 +4083,7 @@ EndSplineSet
 EndChar
 
 StartChar: Ja
-Encoding: 31 2333 31
+Encoding: 2333 2333 31
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -1965,7 +4138,7 @@ EndSplineSet
 EndChar
 
 StartChar: nya
-Encoding: 32 2334 32
+Encoding: 2334 2334 32
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -2015,7 +4188,7 @@ EndSplineSet
 EndChar
 
 StartChar: ta
-Encoding: 33 2335 33
+Encoding: 2335 2335 33
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2061,7 +4234,7 @@ EndSplineSet
 EndChar
 
 StartChar: Ta
-Encoding: 34 2336 34
+Encoding: 2336 2336 34
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2104,7 +4277,7 @@ EndSplineSet
 EndChar
 
 StartChar: da
-Encoding: 35 2337 35
+Encoding: 2337 2337 35
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -2154,7 +4327,7 @@ EndSplineSet
 EndChar
 
 StartChar: Da
-Encoding: 36 2338 36
+Encoding: 2338 2338 36
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -2209,7 +4382,7 @@ EndSplineSet
 EndChar
 
 StartChar: Na
-Encoding: 37 2339 37
+Encoding: 2339 2339 37
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -2254,7 +4427,7 @@ EndSplineSet
 EndChar
 
 StartChar: tha
-Encoding: 38 2340 38
+Encoding: 2340 2340 38
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2293,7 +4466,7 @@ EndSplineSet
 EndChar
 
 StartChar: Tha
-Encoding: 39 2341 39
+Encoding: 2341 2341 39
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2355,7 +4528,7 @@ EndSplineSet
 EndChar
 
 StartChar: dha
-Encoding: 40 2342 40
+Encoding: 2342 2342 40
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2408,7 +4581,7 @@ EndSplineSet
 EndChar
 
 StartChar: Dha
-Encoding: 41 2343 41
+Encoding: 2343 2343 41
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -2468,7 +4641,7 @@ EndSplineSet
 EndChar
 
 StartChar: na
-Encoding: 42 2344 42
+Encoding: 2344 2344 42
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -2498,7 +4671,7 @@ EndSplineSet
 EndChar
 
 StartChar: pa
-Encoding: 44 2346 43
+Encoding: 2346 2346 43
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -2538,7 +4711,7 @@ EndSplineSet
 EndChar
 
 StartChar: Pa
-Encoding: 45 2347 44
+Encoding: 2347 2347 44
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -2592,7 +4765,7 @@ EndSplineSet
 EndChar
 
 StartChar: ba
-Encoding: 46 2348 45
+Encoding: 2348 2348 45
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2643,7 +4816,7 @@ EndSplineSet
 EndChar
 
 StartChar: Ba
-Encoding: 47 2349 46
+Encoding: 2349 2349 46
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2697,7 +4870,7 @@ EndSplineSet
 EndChar
 
 StartChar: ma
-Encoding: 48 2350 47
+Encoding: 2350 2350 47
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2741,7 +4914,7 @@ EndSplineSet
 EndChar
 
 StartChar: ya
-Encoding: 49 2351 48
+Encoding: 2351 2351 48
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -2787,7 +4960,7 @@ EndSplineSet
 EndChar
 
 StartChar: ra
-Encoding: 50 2352 49
+Encoding: 2352 2352 49
 Width: 512
 GlyphClass: 1
 Flags: W
@@ -2831,7 +5004,7 @@ Substitution2: "Single Substitution lookup 19 subtable" dv_vowel_r
 EndChar
 
 StartChar: la
-Encoding: 52 2354 50
+Encoding: 2354 2354 50
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -2882,7 +5055,7 @@ EndSplineSet
 EndChar
 
 StartChar: La
-Encoding: 53 2355 51
+Encoding: 2355 2355 51
 Width: 1024
 GlyphClass: 1
 Flags: W
@@ -2948,7 +5121,7 @@ EndSplineSet
 EndChar
 
 StartChar: wa
-Encoding: 55 2357 52
+Encoding: 2357 2357 52
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -2987,7 +5160,7 @@ EndSplineSet
 EndChar
 
 StartChar: Sa
-Encoding: 56 2358 53
+Encoding: 2358 2358 53
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -3056,7 +5229,7 @@ EndSplineSet
 EndChar
 
 StartChar: za
-Encoding: 57 2359 54
+Encoding: 2359 2359 54
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -3104,7 +5277,7 @@ EndSplineSet
 EndChar
 
 StartChar: sa
-Encoding: 58 2360 55
+Encoding: 2360 2360 55
 Width: 896
 GlyphClass: 1
 Flags: W
@@ -3153,7 +5326,7 @@ EndSplineSet
 EndChar
 
 StartChar: ha
-Encoding: 59 2361 56
+Encoding: 2361 2361 56
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -3212,9 +5385,9 @@ EndSplineSet
 EndChar
 
 StartChar: nukta
-Encoding: 60 2364 57
+Encoding: 2364 2364 57
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "nukta" -256 0 mark 0
 LayerCount: 2
@@ -3231,7 +5404,7 @@ EndSplineSet
 EndChar
 
 StartChar: avagraha
-Encoding: 61 2365 58
+Encoding: 2365 2365 58
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -3281,7 +5454,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_aa
-Encoding: 62 2366 59
+Encoding: 2366 2366 59
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3319,7 +5492,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i
-Encoding: 63 2367 60
+Encoding: 2367 2367 60
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3358,6 +5531,16 @@ SplineSet
  896 1152 l 5,22,-1
 EndSplineSet
 Substitution2: "Single Substitution lookup 17 subtable" short_i_ten
+Substitution2: "Single Substitution lookup 30 subtable" short_i_eleven
+Substitution2: "Single Substitution lookup 31 subtable" short_i_twelve
+Substitution2: "Single Substitution lookup 32 subtable" short_i_thirteen
+Substitution2: "Single Substitution lookup 33 subtable" short_i_fourteen
+Substitution2: "Single Substitution lookup 34 subtable" short_i_fifteen
+Substitution2: "Single Substitution lookup 35 subtable" short_i_sixteen
+Substitution2: "Single Substitution lookup 36 subtable" short_i_seventeen
+Substitution2: "Single Substitution lookup 37 subtable" short_i_eighteen
+Substitution2: "Single Substitution lookup 38 subtable" short_i_nineteen
+Substitution2: "Single Substitution lookup 39 subtable" short_i_twenty
 Substitution2: "Single Substitution lookup 16 subtable" short_i_nine
 Substitution2: "Single Substitution lookup 15 subtable" short_i_eight
 Substitution2: "Single Substitution lookup 14 subtable" short_i_seven
@@ -3368,7 +5551,7 @@ Substitution2: "Single Substitution lookup 10 subtable" short_i_three
 EndChar
 
 StartChar: long_i
-Encoding: 64 2368 61
+Encoding: 2368 2368 61
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3413,9 +5596,9 @@ Substitution2: "Single Substitution lookup 27 subtable" long_i_three
 EndChar
 
 StartChar: dv_u
-Encoding: 65 2369 62
+Encoding: 2369 2369 62
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -384 128 mark 0
 LayerCount: 2
@@ -3452,9 +5635,9 @@ EndSplineSet
 EndChar
 
 StartChar: dv_uu
-Encoding: 66 2370 63
+Encoding: 2370 2370 63
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -384 128 mark 0
 LayerCount: 2
@@ -3491,9 +5674,9 @@ EndSplineSet
 EndChar
 
 StartChar: dv_r
-Encoding: 67 2371 64
+Encoding: 2371 2371 64
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -128 256 mark 0
 LayerCount: 2
@@ -3519,9 +5702,9 @@ Substitution2: "CONTEXTUAL_matra_vocalic_liquid_to_reph subtable" reph
 EndChar
 
 StartChar: dv_rr
-Encoding: 68 2372 65
+Encoding: 2372 2372 65
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -256 256 mark 0
 LayerCount: 2
@@ -3559,9 +5742,9 @@ Substitution2: "CONTEXTUAL_matra_vocalic_liquid_to_reph subtable" reph
 EndChar
 
 StartChar: dv_e_candra
-Encoding: 69 2373 66
+Encoding: 2373 2373 66
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -256 1024 mark 0
 LayerCount: 2
@@ -3586,9 +5769,9 @@ EndSplineSet
 EndChar
 
 StartChar: dv_e_short
-Encoding: 70 2374 67
+Encoding: 2374 2374 67
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -256 1024 mark 0
 LayerCount: 2
@@ -3620,9 +5803,9 @@ EndSplineSet
 EndChar
 
 StartChar: dv_e
-Encoding: 71 2375 68
+Encoding: 2375 2375 68
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -128 1024 mark 0
 LayerCount: 2
@@ -3647,9 +5830,9 @@ EndSplineSet
 EndChar
 
 StartChar: dv_ai
-Encoding: 72 2376 69
+Encoding: 2376 2376 69
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -256 1024 mark 0
 LayerCount: 2
@@ -3686,7 +5869,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_o_candra
-Encoding: 73 2377 70
+Encoding: 2377 2377 70
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3738,7 +5921,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_o_short
-Encoding: 74 2378 71
+Encoding: 2378 2378 71
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3797,7 +5980,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_o
-Encoding: 75 2379 72
+Encoding: 2379 2379 72
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3849,7 +6032,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_au
-Encoding: 76 2380 73
+Encoding: 2380 2380 73
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -3913,9 +6096,9 @@ EndSplineSet
 EndChar
 
 StartChar: virama
-Encoding: 77 2381 74
+Encoding: 2381 2381 74
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -384 128 mark 0
 LayerCount: 2
@@ -3934,102 +6117,8 @@ SplineSet
 EndSplineSet
 EndChar
 
-StartChar: uni0951
-Encoding: -1 2384 75
-Width: 1152
-GlyphClass: 1
-Flags: W
-LayerCount: 2
-Fore
-SplineSet
-0 128 m 1,0,-1
- 0 256 l 1,1,-1
- 128 256 l 1,2,-1
- 128 128 l 1,3,-1
- 0 128 l 1,0,-1
-0 640 m 1,4,-1
- 0 768 l 1,5,-1
- 128 768 l 1,6,-1
- 128 640 l 1,7,-1
- 0 640 l 1,4,-1
-128 0 m 1,8,-1
- 128 128 l 1,9,-1
- 256 128 l 1,10,-1
- 384 128 l 1,11,-1
- 384 0 l 1,12,-1
- 256 0 l 1,13,-1
- 128 0 l 1,8,-1
-128 768 m 1,14,-1
- 128 896 l 1,15,-1
- 256 896 l 1,16,-1
- 384 896 l 1,17,-1
- 384 768 l 1,18,-1
- 256 768 l 1,19,-1
- 128 768 l 1,14,-1
-256 384 m 1,20,-1
- 256 512 l 1,21,-1
- 384 512 l 1,22,-1
- 384 384 l 1,23,-1
- 256 384 l 1,20,-1
-384 128 m 1,24,-1
- 384 256 l 1,25,-1
- 384 384 l 1,26,-1
- 512 384 l 1,27,-1
- 640 384 l 1,28,-1
- 640 256 l 1,29,-1
- 512 256 l 1,30,-1
- 512 128 l 1,31,-1
- 384 128 l 1,24,-1
-384 512 m 1,32,-1
- 384 640 l 1,33,-1
- 384 768 l 1,34,-1
- 512 768 l 1,35,-1
- 512 640 l 1,36,-1
- 512 512 l 1,37,-1
- 384 512 l 1,32,-1
-640 0 m 1,38,-1
- 640 128 l 1,39,-1
- 768 128 l 1,40,-1
- 768 0 l 1,41,-1
- 640 0 l 1,38,-1
-640 384 m 1,42,-1
- 640 512 l 1,43,-1
- 768 512 l 1,44,-1
- 768 384 l 1,45,-1
- 640 384 l 1,42,-1
-640 768 m 1,46,-1
- 640 896 l 1,47,-1
- 768 896 l 1,48,-1
- 768 768 l 1,49,-1
- 640 768 l 1,46,-1
-768 128 m 1,50,-1
- 768 256 l 1,51,-1
- 768 384 l 1,52,-1
- 896 384 l 1,53,-1
- 896 256 l 1,54,-1
- 896 128 l 1,55,-1
- 768 128 l 1,50,-1
-768 640 m 1,56,-1
- 768 768 l 1,57,-1
- 896 768 l 1,58,-1
- 896 640 l 1,59,-1
- 768 640 l 1,56,-1
-768 1024 m 1,60,-1
- 768 1152 l 1,61,-1
- 896 1152 l 1,62,-1
- 896 1024 l 1,63,-1
- 768 1024 l 1,60,-1
-896 768 m 1,64,-1
- 896 896 l 1,65,-1
- 1024 896 l 1,66,-1
- 1024 768 l 1,67,-1
- 896 768 l 1,64,-1
-EndSplineSet
-Validated: 5
-EndChar
-
 StartChar: dv_om
-Encoding: 78 2384 76
+Encoding: 2384 2384 76
 Width: 1152
 GlyphClass: 1
 Flags: W
@@ -4117,7 +6206,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_rr
-Encoding: 88 2400 77
+Encoding: 2400 2400 77
 Width: 1152
 GlyphClass: 1
 Flags: W
@@ -4222,7 +6311,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_vowel_ll
-Encoding: 89 2401 78
+Encoding: 2401 2401 78
 Width: 1152
 GlyphClass: 1
 Flags: W
@@ -4317,9 +6406,9 @@ EndSplineSet
 EndChar
 
 StartChar: dv_l
-Encoding: 90 2402 79
+Encoding: 2402 2402 79
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -256 128 mark 0
 LayerCount: 2
@@ -4369,9 +6458,9 @@ Substitution2: "CONTEXTUAL_matra_vocalic_liquid_to_reph subtable" reph
 EndChar
 
 StartChar: dv_ll
-Encoding: 91 2403 80
+Encoding: 2403 2403 80
 Width: 0
-GlyphClass: 1
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_down" -384 128 mark 0
 LayerCount: 2
@@ -4433,7 +6522,7 @@ Substitution2: "CONTEXTUAL_matra_vocalic_liquid_to_reph subtable" reph
 EndChar
 
 StartChar: danda
-Encoding: 92 2404 81
+Encoding: 2404 2404 81
 Width: 256
 GlyphClass: 1
 Flags: W
@@ -4449,7 +6538,7 @@ EndSplineSet
 EndChar
 
 StartChar: danda_double
-Encoding: 93 2405 82
+Encoding: 2405 2405 82
 Width: 512
 GlyphClass: 1
 Flags: W
@@ -4470,7 +6559,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_zero
-Encoding: 94 2406 83
+Encoding: 2406 2406 83
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -4521,7 +6610,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_one
-Encoding: 95 2407 84
+Encoding: 2407 2407 84
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -4579,7 +6668,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_two
-Encoding: 96 2408 85
+Encoding: 2408 2408 85
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -4629,7 +6718,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_three
-Encoding: 97 2409 86
+Encoding: 2409 2409 86
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -4687,7 +6776,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_four
-Encoding: 98 2410 87
+Encoding: 2410 2410 87
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -4746,7 +6835,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_five
-Encoding: 99 2411 88
+Encoding: 2411 2411 88
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -4786,7 +6875,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_six
-Encoding: 100 2412 89
+Encoding: 2412 2412 89
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -4841,7 +6930,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_seven
-Encoding: 101 2413 90
+Encoding: 2413 2413 90
 Width: 768
 GlyphClass: 1
 Flags: W
@@ -4897,7 +6986,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_eight
-Encoding: 102 2414 91
+Encoding: 2414 2414 91
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -4942,7 +7031,7 @@ EndSplineSet
 EndChar
 
 StartChar: dv_nine
-Encoding: 103 2415 92
+Encoding: 2415 2415 92
 Width: 640
 GlyphClass: 1
 Flags: W
@@ -5000,7 +7089,7 @@ EndSplineSet
 EndChar
 
 StartChar: bar_extend_one
-Encoding: 112 -1 93
+Encoding: 65538 -1 93
 Width: 128
 Flags: W
 LayerCount: 2
@@ -5017,7 +7106,7 @@ EndSplineSet
 EndChar
 
 StartChar: thra
-Encoding: 113 -1 94
+Encoding: 65539 -1 94
 Width: 640
 Flags: W
 AnchorPoint: "nukta" 128 128 basechar 0
@@ -5082,7 +7171,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: bar_fill_gap
-Encoding: 114 -1 95
+Encoding: 65540 -1 95
 Width: 0
 Flags: W
 LayerCount: 2
@@ -5099,7 +7188,7 @@ EndSplineSet
 EndChar
 
 StartChar: la_variant
-Encoding: 115 -1 96
+Encoding: 65541 -1 96
 Width: 1024
 Flags: W
 AnchorPoint: "rakar" 768 256 basechar 0
@@ -5179,7 +7268,7 @@ EndSplineSet
 EndChar
 
 StartChar: ka_half
-Encoding: 116 -1 97
+Encoding: 65542 -1 97
 Width: 768
 Flags: W
 LayerCount: 2
@@ -5220,7 +7309,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Ka_half
-Encoding: 117 -1 98
+Encoding: 65543 -1 98
 Width: 896
 Flags: W
 LayerCount: 2
@@ -5283,7 +7372,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ga_half
-Encoding: 118 -1 99
+Encoding: 65544 -1 99
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5322,7 +7411,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Ga_half
-Encoding: 119 -1 100
+Encoding: 65545 -1 100
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5371,7 +7460,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: xa_half
-Encoding: 120 -1 101
+Encoding: 65546 -1 101
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5400,7 +7489,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ja_half
-Encoding: 121 -1 102
+Encoding: 65547 -1 102
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5436,7 +7525,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: nya_half
-Encoding: 122 -1 103
+Encoding: 65548 -1 103
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5479,7 +7568,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Ja_half
-Encoding: 123 -1 104
+Encoding: 65549 -1 104
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5529,7 +7618,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Na_half
-Encoding: 124 -1 105
+Encoding: 65550 -1 105
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5580,7 +7669,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: tha_half
-Encoding: 125 -1 106
+Encoding: 65551 -1 106
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5614,7 +7703,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Tha_half
-Encoding: 126 -1 107
+Encoding: 65552 -1 107
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5665,7 +7754,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Dha_half
-Encoding: 127 -1 108
+Encoding: 65553 -1 108
 Width: 640
 Flags: W
 LayerCount: 2
@@ -5719,7 +7808,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: na_half
-Encoding: 128 -1 109
+Encoding: 65554 -1 109
 Width: 384
 Flags: W
 LayerCount: 2
@@ -5743,7 +7832,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: pa_half
-Encoding: 129 -1 110
+Encoding: 65555 -1 110
 Width: 384
 Flags: W
 LayerCount: 2
@@ -5770,7 +7859,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ba_half
-Encoding: 130 -1 111
+Encoding: 65556 -1 111
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5823,7 +7912,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Ba_half
-Encoding: 131 -1 112
+Encoding: 65557 -1 112
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5875,7 +7964,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ma_half
-Encoding: 132 -1 113
+Encoding: 65558 -1 113
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5911,7 +8000,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ya_half
-Encoding: 133 -1 114
+Encoding: 65559 -1 114
 Width: 512
 Flags: W
 LayerCount: 2
@@ -5950,7 +8039,7 @@ LCarets2: 1 -2432
 EndChar
 
 StartChar: la_half
-Encoding: 134 -1 115
+Encoding: 65560 -1 115
 Width: 768
 Flags: W
 LayerCount: 2
@@ -6003,7 +8092,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: wa_half
-Encoding: 135 -1 116
+Encoding: 65561 -1 116
 Width: 384
 Flags: W
 LayerCount: 2
@@ -6035,7 +8124,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Sa_half
-Encoding: 136 -1 117
+Encoding: 65562 -1 117
 Width: 512
 Flags: W
 LayerCount: 2
@@ -6099,7 +8188,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: za_half
-Encoding: 137 -1 118
+Encoding: 65563 -1 118
 Width: 512
 Flags: W
 LayerCount: 2
@@ -6140,7 +8229,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: sa_half
-Encoding: 138 -1 119
+Encoding: 65564 -1 119
 Width: 640
 Flags: W
 LayerCount: 2
@@ -6194,7 +8283,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: thra_half
-Encoding: 139 -1 120
+Encoding: 65565 -1 120
 Width: 384
 Flags: W
 LayerCount: 2
@@ -6231,7 +8320,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Pa_half
-Encoding: 140 -1 121
+Encoding: 65566 -1 121
 Width: 768
 Flags: W
 LayerCount: 2
@@ -6289,7 +8378,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: gnya
-Encoding: 141 -1 122
+Encoding: 65567 -1 122
 Width: 1024
 Flags: W
 AnchorPoint: "mark_down" 768 128 basechar 0
@@ -6365,7 +8454,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: gnya_half
-Encoding: 142 -1 123
+Encoding: 65568 -1 123
 Width: 768
 Flags: W
 LayerCount: 2
@@ -6413,7 +8502,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Xa_half
-Encoding: 143 -1 124
+Encoding: 65569 -1 124
 Width: 768
 Flags: W
 LayerCount: 2
@@ -6482,7 +8571,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: La_half
-Encoding: 144 -1 125
+Encoding: 65570 -1 125
 Width: 768
 Flags: W
 LayerCount: 2
@@ -6549,7 +8638,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: kza
-Encoding: 145 -1 126
+Encoding: 65571 -1 126
 Width: 896
 Flags: W
 AnchorPoint: "mark_down" 640 128 basechar 0
@@ -6642,7 +8731,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: kza_half
-Encoding: 146 -1 127
+Encoding: 65572 -1 127
 Width: 640
 Flags: W
 LayerCount: 2
@@ -6717,7 +8806,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: short_i_six
-Encoding: 147 -1 128
+Encoding: 65573 -1 128
 Width: 256
 Flags: W
 LayerCount: 2
@@ -6757,7 +8846,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_five
-Encoding: 148 -1 129
+Encoding: 65574 -1 129
 Width: 256
 Flags: W
 LayerCount: 2
@@ -6798,7 +8887,7 @@ EndSplineSet
 EndChar
 
 StartChar: ru_short
-Encoding: 149 -1 130
+Encoding: 65575 -1 130
 Width: 896
 Flags: W
 LayerCount: 2
@@ -6876,7 +8965,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ru_long
-Encoding: 150 -1 131
+Encoding: 65576 -1 131
 Width: 1152
 Flags: W
 LayerCount: 2
@@ -6960,7 +9049,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: rakar_double
-Encoding: 151 -1 132
+Encoding: 65577 -1 132
 Width: 0
 Flags: W
 AnchorPoint: "rakar" -128 256 mark 0
@@ -6986,8 +9075,9 @@ EndSplineSet
 EndChar
 
 StartChar: udatta
-Encoding: 79 2385 133
+Encoding: 2385 2385 133
 Width: 0
+GlyphClass: 4
 Flags: W
 AnchorPoint: "mark_up" -128 1024 mark 0
 LayerCount: 2
@@ -7004,7 +9094,7 @@ EndSplineSet
 EndChar
 
 StartChar: dhya
-Encoding: 152 -1 134
+Encoding: 65578 -1 134
 Width: 896
 Flags: W
 AnchorPoint: "rakar" 384 128 basechar 0
@@ -7068,7 +9158,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: rakar
-Encoding: 153 -1 135
+Encoding: 65579 -1 135
 Width: 0
 Flags: W
 AnchorPoint: "rakar" 0 256 mark 0
@@ -7097,10 +9187,11 @@ LCarets2: 1 0
 EndChar
 
 StartChar: reph
-Encoding: 154 -1 136
+Encoding: 65580 -1 136
 Width: 0
 Flags: W
 AnchorPoint: "mark_up" -256 1024 mark 0
+AnchorPoint: "mark_reph" 128 1152 basemark 0
 LayerCount: 2
 Fore
 SplineSet
@@ -7124,7 +9215,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Sra
-Encoding: 155 -1 137
+Encoding: 65581 -1 137
 Width: 768
 Flags: W
 AnchorPoint: "mark_down" 512 128 basechar 0
@@ -7201,7 +9292,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: ththa
-Encoding: 156 -1 138
+Encoding: 65582 -1 138
 Width: 1024
 Flags: W
 AnchorPoint: "rakar" 896 128 basechar 0
@@ -7239,7 +9330,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: dhwa
-Encoding: 157 -1 139
+Encoding: 65583 -1 139
 Width: 768
 Flags: W
 AnchorPoint: "rakar" 384 0 basechar 0
@@ -7302,7 +9393,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: hma
-Encoding: 158 -1 140
+Encoding: 65584 -1 140
 Width: 1024
 Flags: W
 AnchorPoint: "rakar" 896 128 basechar 0
@@ -7367,7 +9458,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: hya
-Encoding: 159 -1 141
+Encoding: 65585 -1 141
 Width: 896
 Flags: W
 AnchorPoint: "rakar" 256 0 basechar 0
@@ -7433,7 +9524,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: dhdha
-Encoding: 160 -1 142
+Encoding: 65586 -1 142
 Width: 768
 Flags: W
 AnchorPoint: "rakar" 384 128 basechar 0
@@ -7496,7 +9587,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: dhDha
-Encoding: 161 -1 143
+Encoding: 65587 -1 143
 Width: 1536
 Flags: W
 AnchorPoint: "rakar" 1152 128 basechar 0
@@ -7588,7 +9679,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: nna
-Encoding: 162 -1 144
+Encoding: 65588 -1 144
 Width: 768
 Flags: W
 AnchorPoint: "mark_down" 512 0 basechar 0
@@ -7640,7 +9731,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: kwa
-Encoding: 163 -1 145
+Encoding: 65589 -1 145
 Width: 1024
 Flags: W
 AnchorPoint: "mark_down" 384 0 basechar 0
@@ -7704,7 +9795,7 @@ LCarets2: 2 0 0
 EndChar
 
 StartChar: Sra_half
-Encoding: 164 -1 146
+Encoding: 65590 -1 146
 Width: 512
 Flags: W
 LayerCount: 2
@@ -7771,7 +9862,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ththa_half
-Encoding: 165 -1 147
+Encoding: 65591 -1 147
 Width: 768
 Flags: W
 LayerCount: 2
@@ -7803,7 +9894,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: nna_half
-Encoding: 166 -1 148
+Encoding: 65592 -1 148
 Width: 512
 Flags: W
 LayerCount: 2
@@ -7850,7 +9941,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: kwa_half
-Encoding: 167 -1 149
+Encoding: 65593 -1 149
 Width: 768
 Flags: W
 LayerCount: 2
@@ -7900,7 +9991,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: dhya_half
-Encoding: 168 -1 150
+Encoding: 65594 -1 150
 Width: 640
 Flags: W
 LayerCount: 2
@@ -7958,7 +10049,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: hma_half
-Encoding: 169 -1 151
+Encoding: 65595 -1 151
 Width: 768
 Flags: W
 LayerCount: 2
@@ -8017,7 +10108,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: hya_half
-Encoding: 170 -1 152
+Encoding: 65596 -1 152
 Width: 640
 Flags: W
 LayerCount: 2
@@ -8077,7 +10168,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: short_i_three
-Encoding: 171 -1 153
+Encoding: 65597 -1 153
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8117,7 +10208,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_four
-Encoding: 172 -1 154
+Encoding: 65598 -1 154
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8157,7 +10248,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_five
-Encoding: 173 -1 155
+Encoding: 65599 -1 155
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8197,7 +10288,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_seven
-Encoding: 174 -1 156
+Encoding: 65600 -1 156
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8237,7 +10328,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_eight
-Encoding: 175 -1 157
+Encoding: 65601 -1 157
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8277,7 +10368,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_nine
-Encoding: 176 -1 158
+Encoding: 65602 -1 158
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8317,7 +10408,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_ten
-Encoding: 177 -1 159
+Encoding: 65603 -1 159
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8357,7 +10448,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_eleven
-Encoding: 178 -1 160
+Encoding: 65604 -1 160
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8397,7 +10488,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_twelve
-Encoding: 179 -1 161
+Encoding: 65605 -1 161
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8437,7 +10528,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_thirteen
-Encoding: 180 -1 162
+Encoding: 65606 -1 162
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8477,7 +10568,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_fourteen
-Encoding: 181 -1 163
+Encoding: 65607 -1 163
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8517,7 +10608,7 @@ EndSplineSet
 EndChar
 
 StartChar: short_i_fifteen
-Encoding: 182 -1 164
+Encoding: 65608 -1 164
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8557,7 +10648,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_three
-Encoding: 183 -1 165
+Encoding: 65609 -1 165
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8598,7 +10689,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_four
-Encoding: 184 -1 166
+Encoding: 65610 -1 166
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8639,7 +10730,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_six
-Encoding: 185 -1 167
+Encoding: 65611 -1 167
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8680,7 +10771,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_seven
-Encoding: 186 -1 168
+Encoding: 65612 -1 168
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8721,7 +10812,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_eight
-Encoding: 187 -1 169
+Encoding: 65613 -1 169
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8762,7 +10853,7 @@ EndSplineSet
 EndChar
 
 StartChar: long_i_nine
-Encoding: 188 -1 170
+Encoding: 65614 -1 170
 Width: 256
 Flags: W
 LayerCount: 2
@@ -8803,7 +10894,7 @@ EndSplineSet
 EndChar
 
 StartChar: marwari_da
-Encoding: 104 2424 171
+Encoding: 2424 2424 171
 Width: 768
 Flags: W
 AnchorPoint: "nukta" 128 256 basechar 0
@@ -8855,7 +10946,7 @@ EndSplineSet
 EndChar
 
 StartChar: ya_slash
-Encoding: 106 2426 172
+Encoding: 2426 2426 172
 Width: 896
 Flags: W
 AnchorPoint: "nukta" 384 256 basechar 0
@@ -8909,7 +11000,7 @@ EndSplineSet
 EndChar
 
 StartChar: ja_nukta_triple
-Encoding: 105 2425 173
+Encoding: 2425 2425 173
 Width: 896
 Flags: W
 AnchorPoint: "rakar" 768 128 basechar 0
@@ -8965,7 +11056,7 @@ EndSplineSet
 EndChar
 
 StartChar: ka_nukta
-Encoding: 80 2392 174
+Encoding: 2392 2392 174
 Width: 1024
 Flags: W
 AnchorPoint: "mark_down" 384 128 basechar 0
@@ -8980,7 +11071,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Ka_nukta
-Encoding: 81 2393 175
+Encoding: 2393 2393 175
 Width: 1152
 Flags: W
 AnchorPoint: "rakar" 384 128 basechar 0
@@ -8995,7 +11086,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ga_nukta
-Encoding: 82 2394 176
+Encoding: 2394 2394 176
 Width: 768
 Flags: W
 AnchorPoint: "mark_down" 512 128 basechar 0
@@ -9010,7 +11101,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ja_nukta
-Encoding: 83 2395 177
+Encoding: 2395 2395 177
 Width: 896
 Flags: W
 AnchorPoint: "rakar" 768 128 basechar 0
@@ -9025,7 +11116,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: da_nukta
-Encoding: 84 2396 178
+Encoding: 2396 2396 178
 Width: 640
 Flags: W
 AnchorPoint: "rakar" 256 128 basechar 0
@@ -9040,7 +11131,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Da_nukta
-Encoding: 85 2397 179
+Encoding: 2397 2397 179
 Width: 896
 Flags: W
 AnchorPoint: "rakar" 384 128 basechar 0
@@ -9055,7 +11146,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: Pa_nukta
-Encoding: 86 2398 180
+Encoding: 2398 2398 180
 Width: 1024
 Flags: W
 AnchorPoint: "rakar" 384 512 basechar 0
@@ -9070,7 +11161,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ya_nukta
-Encoding: 87 2399 181
+Encoding: 2399 2399 181
 Width: 768
 Flags: W
 AnchorPoint: "mark_down" 512 128 basechar 0
@@ -9085,7 +11176,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: na_nukta
-Encoding: 43 2345 182
+Encoding: 2345 2345 182
 Width: 640
 Flags: W
 AnchorPoint: "mark_down" 384 128 basechar 0
@@ -9100,7 +11191,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ra_nukta
-Encoding: 51 2353 183
+Encoding: 2353 2353 183
 Width: 512
 Flags: W
 AnchorPoint: "mark_down" 128 128 basechar 0
@@ -9114,7 +11205,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: La_nukta
-Encoding: 54 2356 184
+Encoding: 2356 2356 184
 Width: 1024
 Flags: W
 AnchorPoint: "mark_down" 640 128 basechar 0
@@ -9129,7 +11220,7 @@ LCarets2: 1 0
 EndChar
 
 StartChar: ga_bar
-Encoding: 107 2427 185
+Encoding: 2427 2427 185
 Width: 768
 Flags: W
 AnchorPoint: "rakar" 512 256 basechar 0
@@ -9170,7 +11261,7 @@ EndSplineSet
 EndChar
 
 StartChar: ja_bar
-Encoding: 108 2428 186
+Encoding: 2428 2428 186
 Width: 896
 Flags: W
 AnchorPoint: "rakar" 768 128 basechar 0
@@ -9216,7 +11307,7 @@ EndSplineSet
 EndChar
 
 StartChar: da_bar
-Encoding: 109 2430 187
+Encoding: 2430 2430 187
 Width: 640
 Flags: W
 AnchorPoint: "mark_down" 256 0 basechar 0
@@ -9269,7 +11360,7 @@ EndSplineSet
 EndChar
 
 StartChar: ba_bar
-Encoding: 110 2431 188
+Encoding: 2431 2431 188
 Width: 768
 Flags: W
 AnchorPoint: "rakar" 384 256 basechar 0
@@ -9323,7 +11414,7 @@ EndSplineSet
 EndChar
 
 StartChar: uni0900
-Encoding: 2 2304 189
+Encoding: 2304 2304 189
 Width: 0
 Flags: W
 AnchorPoint: "mark_up" -256 1024 mark 0
@@ -9349,7 +11440,7 @@ EndSplineSet
 EndChar
 
 StartChar: ra_nukta_half
-Encoding: 189 -1 190
+Encoding: 65615 -1 190
 Width: 640
 Flags: W
 LayerCount: 2
@@ -9377,6 +11468,268 @@ SplineSet
  128 512 l 1,12,-1
 EndSplineSet
 Ligature2: "half subtable" ra_nukta virama
+EndChar
+
+StartChar: anudatta
+Encoding: 2386 2386 191
+Width: 0
+GlyphClass: 4
+Flags: W
+AnchorPoint: "mark_up" -256 1024 mark 0
+LayerCount: 2
+Fore
+SplineSet
+-384 -128 m 1,0,-1
+ -384 0 l 1,1,-1
+ 0 0 l 1,2,-1
+ 0 -128 l 1,3,-1
+ -384 -128 l 1,0,-1
+EndSplineSet
+EndChar
+
+StartChar: zwnj
+Encoding: 8204 8204 192
+Width: 0
+Flags: W
+LayerCount: 2
+EndChar
+
+StartChar: zwj
+Encoding: 8205 8205 193
+Width: 0
+Flags: W
+LayerCount: 2
+EndChar
+
+StartChar: short_i_sixteen
+Encoding: 65616 -1 194
+Width: 256
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+128 512 m 1,0,-1
+ 128 128 l 1,1,-1
+ 0 128 l 1,2,-1
+ 0 384 l 1,3,-1
+ 0 896 l 1,4,-1
+ -128 896 l 1,5,-1
+ -128 1024 l 1,6,-1
+ 0 1024 l 1,7,-1
+ 0 1280 l 1,8,-1
+ 128 1280 l 1,9,-1
+ 128 1024 l 1,10,-1
+ 256 1024 l 1,11,-1
+ 256 896 l 1,12,-1
+ 128 896 l 1,13,-1
+ 128 512 l 1,0,-1
+1920 1280 m 5,14,-1
+ 128 1280 l 1,15,-1
+ 128 1408 l 1,16,-1
+ 1920 1408 l 5,17,-1
+ 1920 1280 l 5,14,-1
+1920 1280 m 5,18,-1
+ 2048 1280 l 5,19,-1
+ 2048 1152 l 5,20,-1
+ 1920 1152 l 5,21,-1
+ 1920 1280 l 5,18,-1
+2176 1152 m 5,22,-1
+ 2176 1024 l 5,23,-1
+ 2048 1024 l 5,24,-1
+ 2048 1152 l 5,25,-1
+ 2176 1152 l 5,22,-1
+EndSplineSet
+EndChar
+
+StartChar: short_i_seventeen
+Encoding: 65617 -1 195
+Width: 256
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+128 512 m 1,0,-1
+ 128 128 l 1,1,-1
+ 0 128 l 1,2,-1
+ 0 384 l 1,3,-1
+ 0 896 l 1,4,-1
+ -128 896 l 1,5,-1
+ -128 1024 l 1,6,-1
+ 0 1024 l 1,7,-1
+ 0 1280 l 1,8,-1
+ 128 1280 l 1,9,-1
+ 128 1024 l 1,10,-1
+ 256 1024 l 1,11,-1
+ 256 896 l 1,12,-1
+ 128 896 l 1,13,-1
+ 128 512 l 1,0,-1
+2048 1280 m 5,14,-1
+ 128 1280 l 1,15,-1
+ 128 1408 l 1,16,-1
+ 2048 1408 l 5,17,-1
+ 2048 1280 l 5,14,-1
+2048 1280 m 5,18,-1
+ 2176 1280 l 5,19,-1
+ 2176 1152 l 5,20,-1
+ 2048 1152 l 5,21,-1
+ 2048 1280 l 5,18,-1
+2304 1152 m 5,22,-1
+ 2304 1024 l 5,23,-1
+ 2176 1024 l 5,24,-1
+ 2176 1152 l 5,25,-1
+ 2304 1152 l 5,22,-1
+EndSplineSet
+EndChar
+
+StartChar: short_i_eighteen
+Encoding: 65618 -1 196
+Width: 256
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+128 512 m 1,0,-1
+ 128 128 l 1,1,-1
+ 0 128 l 1,2,-1
+ 0 384 l 1,3,-1
+ 0 896 l 1,4,-1
+ -128 896 l 1,5,-1
+ -128 1024 l 1,6,-1
+ 0 1024 l 1,7,-1
+ 0 1280 l 1,8,-1
+ 128 1280 l 1,9,-1
+ 128 1024 l 1,10,-1
+ 256 1024 l 1,11,-1
+ 256 896 l 1,12,-1
+ 128 896 l 1,13,-1
+ 128 512 l 1,0,-1
+2176 1280 m 5,14,-1
+ 128 1280 l 1,15,-1
+ 128 1408 l 1,16,-1
+ 2176 1408 l 5,17,-1
+ 2176 1280 l 5,14,-1
+2176 1280 m 5,18,-1
+ 2304 1280 l 5,19,-1
+ 2304 1152 l 5,20,-1
+ 2176 1152 l 5,21,-1
+ 2176 1280 l 5,18,-1
+2432 1152 m 5,22,-1
+ 2432 1024 l 5,23,-1
+ 2304 1024 l 5,24,-1
+ 2304 1152 l 5,25,-1
+ 2432 1152 l 5,22,-1
+EndSplineSet
+EndChar
+
+StartChar: short_i_nineteen
+Encoding: 65619 -1 197
+Width: 256
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+128 512 m 1,0,-1
+ 128 128 l 1,1,-1
+ 0 128 l 1,2,-1
+ 0 384 l 1,3,-1
+ 0 896 l 1,4,-1
+ -128 896 l 1,5,-1
+ -128 1024 l 1,6,-1
+ 0 1024 l 1,7,-1
+ 0 1280 l 1,8,-1
+ 128 1280 l 1,9,-1
+ 128 1024 l 1,10,-1
+ 256 1024 l 1,11,-1
+ 256 896 l 1,12,-1
+ 128 896 l 1,13,-1
+ 128 512 l 1,0,-1
+2304 1280 m 5,14,-1
+ 128 1280 l 1,15,-1
+ 128 1408 l 1,16,-1
+ 2304 1408 l 5,17,-1
+ 2304 1280 l 5,14,-1
+2304 1280 m 5,18,-1
+ 2432 1280 l 5,19,-1
+ 2432 1152 l 5,20,-1
+ 2304 1152 l 5,21,-1
+ 2304 1280 l 5,18,-1
+2560 1152 m 5,22,-1
+ 2560 1024 l 5,23,-1
+ 2432 1024 l 5,24,-1
+ 2432 1152 l 5,25,-1
+ 2560 1152 l 5,22,-1
+EndSplineSet
+EndChar
+
+StartChar: short_i_twenty
+Encoding: 65620 -1 198
+Width: 256
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+128 512 m 1,0,-1
+ 128 128 l 1,1,-1
+ 0 128 l 1,2,-1
+ 0 384 l 1,3,-1
+ 0 896 l 1,4,-1
+ -128 896 l 1,5,-1
+ -128 1024 l 1,6,-1
+ 0 1024 l 1,7,-1
+ 0 1280 l 1,8,-1
+ 128 1280 l 1,9,-1
+ 128 1024 l 1,10,-1
+ 256 1024 l 1,11,-1
+ 256 896 l 1,12,-1
+ 128 896 l 1,13,-1
+ 128 512 l 1,0,-1
+2432 1280 m 5,14,-1
+ 128 1280 l 1,15,-1
+ 128 1408 l 1,16,-1
+ 2432 1408 l 5,17,-1
+ 2432 1280 l 5,14,-1
+2432 1280 m 5,18,-1
+ 2560 1280 l 5,19,-1
+ 2560 1152 l 5,20,-1
+ 2432 1152 l 5,21,-1
+ 2432 1280 l 5,18,-1
+2688 1152 m 5,22,-1
+ 2688 1024 l 5,23,-1
+ 2560 1024 l 5,24,-1
+ 2560 1152 l 5,25,-1
+ 2688 1152 l 5,22,-1
+EndSplineSet
+EndChar
+
+StartChar: dv_abbreviation_sign
+Encoding: 2416 2416 199
+Width: 512
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+0 512 m 1,0,-1
+ 0 640 l 1,1,-1
+ 128 640 l 1,2,-1
+ 128 512 l 1,3,-1
+ 0 512 l 1,0,-1
+256 512 m 1,4,-1
+ 256 640 l 1,5,-1
+ 384 640 l 1,6,-1
+ 384 512 l 1,7,-1
+ 256 512 l 1,4,-1
+128 640 m 1,8,-1
+ 128 768 l 1,9,-1
+ 256 768 l 1,10,-1
+ 256 640 l 1,11,-1
+ 128 640 l 1,8,-1
+128 384 m 1,12,-1
+ 128 512 l 1,13,-1
+ 256 512 l 1,14,-1
+ 256 384 l 1,15,-1
+ 128 384 l 1,12,-1
+EndSplineSet
 EndChar
 EndChars
 EndSplineFont
